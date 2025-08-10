@@ -23,7 +23,7 @@ mode = "sequential"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "cd magesta-digital-site && npm run dev"
+args = "cd magesta-digital-site && npm run dev -- --hostname 0.0.0.0"
 
 [[ports]]
 localPort = 3000
