@@ -3,6 +3,17 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    background-color: #111111;
+    color: white;
+  }
+}
+
 @layer utilities {
   .animation-delay-2000 {
     animation-delay: 2s;
@@ -28,10 +39,7 @@
   animation: blob 7s infinite;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  background-color: #111111;
+/* Forçar estilos se necessário */
+* {
+  box-sizing: border-box;
 }
