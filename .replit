@@ -12,3 +12,15 @@ channel = "stable-24_11"
 run = ["node", "index.js"]
 deploymentTarget = "autoscale"
 ignorePorts = false
+
+[workflows]
+runButton = "Next.js Development Server"
+
+[[workflows.workflow]]
+name = "Next.js Development Server"
+author = 44262441
+mode = "sequential"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "cd magesta-digital-site && npm run dev"
